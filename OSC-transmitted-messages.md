@@ -1,10 +1,12 @@
 ## Format of OSC transmitted messages
 
 OSC messages are formatted as follows:\
+\
 **```prefix + "/" + index + attribute : value```**
 
 
 If **```index```** is disabled, messages are formatted as follows:\
+\
 **```prefix + attribute : value```**
 
 **```attribute```** depends of mode set by the user or can be manually defined.
