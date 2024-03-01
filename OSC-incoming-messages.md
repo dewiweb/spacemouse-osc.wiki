@@ -1,6 +1,6 @@
 ## Valid incoming messages
 
-| Message | Description | Value range |
+| Address | Description | Argument |
 | --- | --- | --- |
 | /mode | change the mode between the 6 proposed | aed / ad /xyz / xy / custom1 / custom2 / custom3|
 | /prefix | change the prefix | a valid OSC address|
