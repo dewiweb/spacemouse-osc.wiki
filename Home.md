@@ -22,4 +22,4 @@ Install the latest version of Spacemouse-OSC for your platform (actually support
 
 Spacemouse-OSC is a simple and easy-to-use application.
 You can adjust the settings opening the "Preferences" menu with the top-left button.
-After the first launch and after each change, the settings are automatically saved in a config.json file in your home directory (usually ~/Documents/spacemouse-OSC on Linux).
+After the first launch and after each change, the settings are automatically saved in a config.json file in your home directory (usually ```~/Documents/spacemouse-OSC``` on Linux).
